@@ -1,0 +1,8 @@
+pyTelegramBotAPI
+opencv-python-headless
+Pillow
+arabic-reshaper
+python-bidi
+yt-dlp
+numpy
+requests
